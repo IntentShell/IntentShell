@@ -5,7 +5,7 @@ All packages install the man pages too (see [Man pages](man-pages.md)).
 
 | System | How |
 |---|---|
-| macOS (Apple silicon or Intel) | [Disk image or tarball](#macos) |
+| macOS (Apple silicon or Intel) | [Homebrew](#homebrew), [disk image or tarball](#macos) |
 | Fedora, RHEL, Rocky, AlmaLinux, CentOS Stream | [RPM](#fedora-rhel-and-suse-rpm) |
 | SLES, openSUSE Leap, Tumbleweed | [RPM](#fedora-rhel-and-suse-rpm) |
 | Debian, Ubuntu, Linux Mint, LMDE | [DEB](#debian-ubuntu-and-linux-mint-deb) |
@@ -25,6 +25,20 @@ The Linux packages depend on `logrotate`, which rotates the
 They also add **ish** to the desktop's application menu, under System with the
 terminals. It opens a terminal window running `ish`, in the terminal your desktop
 uses for command-line programs.
+
+## Homebrew
+
+On macOS and Linux with [Homebrew](https://brew.sh):
+
+```console
+$ brew install intentshell/tap/intentshell
+```
+
+This builds the latest release from source, so it takes a moment and installs
+Rust if Homebrew does not have it. It installs `ish`, its man pages and
+`logrotate`. The modules are not included. Upgrade with
+`brew upgrade intentshell`. The formula is in
+[IntentShell/homebrew-tap](https://github.com/IntentShell/homebrew-tap).
 
 ## Windows
 
