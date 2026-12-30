@@ -134,3 +134,34 @@ jobs:
           gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 \
             || gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --generate-notes
           gh release upload "$GITHUB_REF_NAME" assets/* --repo "$GITHUB_REPOSITORY" --clobber
+
+  # Points the formula in IntentShell/homebrew-tap at the new release. The job token
+  # cannot write to another repository, so this needs the HOMEBREW_TAP_TOKEN secret.
+  homebrew:
+    needs: publish
+    if: github.ref_type == 'tag' && !contains(github.ref_name, '-') && github.repository == 'IntentShell/IntentShell'
+    runs-on: ubuntu-latest
+    env:
+      TAP_TOKEN: ${{ secrets.HOMEBREW_TAP_TOKEN }}
+    steps:
+      - name: Check for the token
+        if: env.TAP_TOKEN == ''
+        run: echo "::warning::HOMEBREW_TAP_TOKEN is not set, so the Homebrew formula was not updated"
+      - uses: actions/checkout@v7
+        if: env.TAP_TOKEN != ''
+        with:
+          repository: IntentShell/homebrew-tap
+          token: ${{ env.TAP_TOKEN }}
+      - name: Update the formula
+        if: env.TAP_TOKEN != ''
+        run: |
+          url="https://github.com/$GITHUB_REPOSITORY/archive/refs/tags/$GITHUB_REF_NAME.tar.gz"
+          curl -fsSL -o "$RUNNER_TEMP/source.tar.gz" "$url"
+          sha=$(sha256sum "$RUNNER_TEMP/source.tar.gz" | cut -d' ' -f1)
+          f=Formula/intentshell.rb
+          sed -i -E "s|^  url \".*\"|  url \"$url\"|; s|^  sha256 \".*\"|  sha256 \"$sha\"|" "$f"
+          if git diff --quiet; then echo "formula is already up to date"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "intentshell ${GITHUB_REF_NAME#v}"
+          git push

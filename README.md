@@ -109,6 +109,10 @@ For a shorter overview with links to every guide, see [FEATURES.md](FEATURES.md)
 
 ---
 
+## Install
+
+On macOS and Linux with [Homebrew](https://brew.sh): `brew install intentshell/tap/intentshell`. Other packages are described in [docs/src/install.md](docs/src/install.md).
+
 ## Build & Run
 
 ```bash

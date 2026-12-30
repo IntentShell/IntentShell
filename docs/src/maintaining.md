@@ -49,6 +49,15 @@ needs *Settings → Pages → Source* set to *GitHub Actions* once. The resultin
 `https://<owner>.github.io/IntentShell/`. Any static host works too: upload the
 contents of `docs/book/`.
 
+## Releases and Homebrew
+
+Pushing a `v*` tag runs `.github/workflows/release.yml`. Its last job points the
+formula in [IntentShell/homebrew-tap](https://github.com/IntentShell/homebrew-tap)
+at the new tag. It needs the repository secret `HOMEBREW_TAP_TOKEN`: a
+fine-grained personal access token owned by `IntentShell`, limited to
+`homebrew-tap`, with *Contents: Read and write*. Without the secret the job only
+warns. When the token expires, the job fails until the secret is replaced.
+
 ## Keeping it right
 
 When you change behavior, update, in this order:
