@@ -7,7 +7,7 @@
 
 # IntentShell ✦
 
-[![CI](https://github.com/roheim/IntentShell/actions/workflows/ci.yml/badge.svg)](https://github.com/roheim/IntentShell/actions/workflows/ci.yml) [![License: GPL-2.0](https://img.shields.io/badge/license-GPL--2.0-blue.svg)](LICENSE)
+[![CI](https://github.com/IntentShell/IntentShell/actions/workflows/ci.yml/badge.svg)](https://github.com/IntentShell/IntentShell/actions/workflows/ci.yml) [![License: GPL-2.0](https://img.shields.io/badge/license-GPL--2.0-blue.svg)](LICENSE)
 
 **An intent-aware, snapshot-safe, AI-native shell for macOS, Linux and Windows, written in Rust.**
 

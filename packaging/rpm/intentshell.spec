@@ -20,7 +20,7 @@ Release:        1%{?dist}
 Summary:        Intent-aware, snapshot-safe, AI-native shell
 
 License:        GPL-2.0-only
-URL:            https://github.com/roheim/IntentShell
+URL:            https://github.com/IntentShell/IntentShell
 Source0:        %{name}-%{version}.tar.gz
 Source1:        %{name}-%{version}-vendor.tar.xz
 

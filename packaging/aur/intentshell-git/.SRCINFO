@@ -2,7 +2,7 @@ pkgbase = intentshell-git
 	pkgdesc = Intent-aware, snapshot-safe, AI-native shell (ish) - development version
 	pkgver = 0.8.0.r0.gf2ed949
 	pkgrel = 1
-	url = https://github.com/roheim/IntentShell
+	url = https://github.com/IntentShell/IntentShell
 	install = intentshell.install
 	arch = x86_64
 	arch = aarch64
@@ -16,7 +16,7 @@ pkgbase = intentshell-git
 	provides = intentshell
 	conflicts = intentshell
 	options = !debug
-	source = intentshell-git::git+https://github.com/roheim/IntentShell.git
+	source = intentshell-git::git+https://github.com/IntentShell/IntentShell.git
 	sha256sums = SKIP
 
 pkgname = intentshell-git

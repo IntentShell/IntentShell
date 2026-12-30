@@ -58,7 +58,7 @@ set -euo pipefail
 ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)
 MODULES_DIR=${MODULES_DIR:-$ROOT/modules}
 BIN_DIR=${MODULE_BIN_DIR:-$ROOT/target/release}
-URL=https://github.com/roheim/IntentShell
+URL=https://github.com/IntentShell/IntentShell
 MAINTAINER='roheim <297956+roheim@users.noreply.github.com>'
 LIBDIR=usr/lib/ish/modules          # Linux system module directory (relative to /)
 MACDIR=usr/local/share/ish/modules  # macOS system module directory (relative to /)
