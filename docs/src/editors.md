@@ -33,7 +33,7 @@ indentation. It is not in the VS Code Marketplace, so you install it from a file
 
 If the `code` command is missing on macOS, run **Shell Command: Install 'code'
 command in PATH** from the Command Palette. To update, install the newer file
-the same way. To remove it: `code --uninstall-extension roheim.intentshell`.
+the same way. To remove it: `code --uninstall-extension intentshell.intentshell`.
 
 ### What it recognizes
 
@@ -70,8 +70,8 @@ This needs the owner of the project:
 1. Create a publisher at
    [marketplace.visualstudio.com/manage](https://marketplace.visualstudio.com/manage)
    with a Microsoft account. The ID cannot be changed later. The extension uses
-   `roheim`; if you take another ID, change `publisher` in
-   `editors/vscode/package.json`.
+   `intentshell`, the `publisher` in `editors/vscode/package.json`; if you take another
+   ID, change it there.
 2. In `editors/vscode`, run `npm run package`, then upload the `.vsix` on that
    page.
 

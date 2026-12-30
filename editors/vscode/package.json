@@ -3,7 +3,7 @@
   "displayName": "IntentShell (ish)",
   "description": "Syntax colors for IntentShell .ish scripts",
   "version": "0.1.0",
-  "publisher": "roheim",
+  "publisher": "intentshell",
   "license": "GPL-2.0-only",
   "icon": "icon.png",
   "repository": {
