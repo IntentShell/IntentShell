@@ -1,7 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: IntentShell
 Upstream-Contact: roheim <297956+roheim@users.noreply.github.com>
-Source: https://github.com/roheim/IntentShell
+Source: https://github.com/IntentShell/IntentShell
 
 Files: *
 Copyright: roheim and IntentShell contributors

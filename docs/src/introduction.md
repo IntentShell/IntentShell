@@ -66,4 +66,4 @@ machines through [`conn run`](connections.md#one-command-on-many-servers).
 | Read this offline as man pages | [Man pages](man-pages.md) |
 
 IntentShell is released under the GNU General Public License, version 2 only.
-The source is at <https://github.com/roheim/IntentShell>.
+The source is at <https://github.com/IntentShell/IntentShell>.

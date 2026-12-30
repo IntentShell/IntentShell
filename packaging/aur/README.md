@@ -49,7 +49,7 @@ copy `PKGBUILD`, `.SRCINFO`, `intentshell.install` in, `git add`, `git commit`,
 2. In `intentshell/PKGBUILD` set `pkgver`, reset `pkgrel=1`, then
    `updpkgsums && makepkg --printsrcinfo > .SRCINFO` on an Arch machine (or in the
    container: `verify.sh` fails if `.SRCINFO` is stale). The sha256 is of
-   `https://github.com/roheim/IntentShell/archive/refs/tags/vX.Y.Z.tar.gz`.
+   `https://github.com/IntentShell/IntentShell/archive/refs/tags/vX.Y.Z.tar.gz`.
 3. `publish.sh intentshell`. `intentshell-git` needs no change for new releases
    (AUR helpers compute `pkgver()` themselves).
 

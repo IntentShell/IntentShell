@@ -13,7 +13,7 @@
 ## Compile and run
 
 ```console
-$ git clone https://github.com/roheim/IntentShell
+$ git clone https://github.com/IntentShell/IntentShell
 $ cd IntentShell
 $ cargo build --release
 $ ./target/release/ish

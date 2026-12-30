@@ -6,7 +6,7 @@
 # intentshell-$pkgver.tar.gz (what `git archive` produces).
 #
 # For an AUR-style package that downloads a release instead, replace source with
-#   source=("$pkgname-$pkgver.tar.gz::https://github.com/roheim/IntentShell/archive/v$pkgver.tar.gz")
+#   source=("$pkgname-$pkgver.tar.gz::https://github.com/IntentShell/IntentShell/archive/v$pkgver.tar.gz")
 # and set a real checksum with `updpkgsums`.
 
 pkgname=intentshell
@@ -14,7 +14,7 @@ pkgver=0.8.0
 pkgrel=1
 pkgdesc='Intent-aware, snapshot-safe, AI-native shell (ish)'
 arch=('x86_64' 'aarch64')
-url='https://github.com/roheim/IntentShell'
+url='https://github.com/IntentShell/IntentShell'
 license=('GPL-2.0-only')
 depends=('glibc' 'gcc-libs' 'logrotate')
 makedepends=('cargo')

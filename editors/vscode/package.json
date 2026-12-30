@@ -8,13 +8,13 @@
   "icon": "icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/roheim/IntentShell.git",
+    "url": "https://github.com/IntentShell/IntentShell.git",
     "directory": "editors/vscode"
   },
   "bugs": {
-    "url": "https://github.com/roheim/IntentShell/issues"
+    "url": "https://github.com/IntentShell/IntentShell/issues"
   },
-  "homepage": "https://github.com/roheim/IntentShell#readme",
+  "homepage": "https://github.com/IntentShell/IntentShell#readme",
   "engines": {
     "vscode": "^1.75.0"
   },

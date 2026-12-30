@@ -11,7 +11,7 @@
 
 Please do **not** open a public issue or pull request for an unfixed
 vulnerability. Report it privately through GitHub's
-["Report a vulnerability"](https://github.com/roheim/IntentShell/security/advisories/new)
+["Report a vulnerability"](https://github.com/IntentShell/IntentShell/security/advisories/new)
 button on the repository's Security tab. The template in
 [`.github/VULNERABILITY_REPORT.yml`](.github/VULNERABILITY_REPORT.yml) lists the
 details that help (version, platform, reproduction steps, impact).

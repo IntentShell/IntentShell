@@ -10,8 +10,8 @@ build-dir = "book"
 create-missing = false
 
 [output.html]
-git-repository-url = "https://github.com/roheim/IntentShell"
-edit-url-template = "https://github.com/roheim/IntentShell/edit/master/docs/{path}"
+git-repository-url = "https://github.com/IntentShell/IntentShell"
+edit-url-template = "https://github.com/IntentShell/IntentShell/edit/master/docs/{path}"
 default-theme = "light"
 preferred-dark-theme = "navy"
 

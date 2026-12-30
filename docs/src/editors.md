@@ -10,7 +10,7 @@ indentation. It is not in the VS Code Marketplace, so you install it from a file
 
 1. Get the `.vsix` file. Releases after 0.8.0 have it as
    `intentshell-VERSION.vsix` on the
-   [releases page](https://github.com/roheim/IntentShell/releases). To build it
+   [releases page](https://github.com/IntentShell/IntentShell/releases). To build it
    from a checkout instead, with [Node.js](https://nodejs.org) 20 or later:
 
    ```console
